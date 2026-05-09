@@ -1,0 +1,35 @@
+﻿   Qt/MSBuild: 3.5.0.0
+   Qt: 6.11.0
+  ChunkStore.cpp
+  CompressionSystem.cpp
+  FileGraph.cpp
+  HuffmanTree.cpp
+  UndoRedoManager.cpp
+  Utils.cpp
+  MainWindow.cpp
+  QtWidgetsApplication1.cpp
+  main.cpp
+\Desktop\DSA Project\SFML University Course Registartion\CompressionSystem.cpp(1,1): error C1083: Cannot open source file: '..\..\..\..\Desktop\DSA Project\SFML University Course Registartion\CompressionSystem.cpp': No such file or directory
+  (compiling source file '/Desktop/DSA%20Project/SFML%20University%20Course%20Registartion/CompressionSystem.cpp')
+  
+\Desktop\DSA Project\SFML University Course Registartion\FileGraph.cpp(1,1): error C1083: Cannot open source file: '..\..\..\..\Desktop\DSA Project\SFML University Course Registartion\FileGraph.cpp': No such file or directory
+  (compiling source file '/Desktop/DSA%20Project/SFML%20University%20Course%20Registartion/FileGraph.cpp')
+  
+\Desktop\DSA Project\SFML University Course Registartion\ChunkStore.cpp(1,1): error C1083: Cannot open source file: '..\..\..\..\Desktop\DSA Project\SFML University Course Registartion\ChunkStore.cpp': No such file or directory
+  (compiling source file '/Desktop/DSA%20Project/SFML%20University%20Course%20Registartion/ChunkStore.cpp')
+  
+\Desktop\DSA Project\SFML University Course Registartion\HuffmanTree.cpp(1,1): error C1083: Cannot open source file: '..\..\..\..\Desktop\DSA Project\SFML University Course Registartion\HuffmanTree.cpp': No such file or directory
+  (compiling source file '/Desktop/DSA%20Project/SFML%20University%20Course%20Registartion/HuffmanTree.cpp')
+  
+\Desktop\DSA Project\SFML University Course Registartion\UndoRedoManager.cpp(1,1): error C1083: Cannot open source file: '..\..\..\..\Desktop\DSA Project\SFML University Course Registartion\UndoRedoManager.cpp': No such file or directory
+  (compiling source file '/Desktop/DSA%20Project/SFML%20University%20Course%20Registartion/UndoRedoManager.cpp')
+  
+\Desktop\DSA Project\SFML University Course Registartion\Utils.cpp(1,1): error C1083: Cannot open source file: '..\..\..\..\Desktop\DSA Project\SFML University Course Registartion\Utils.cpp': No such file or directory
+  (compiling source file '/Desktop/DSA%20Project/SFML%20University%20Course%20Registartion/Utils.cpp')
+  
+C:\Users\User\Desktop\File Compression System\QtWidgetsApplication1\MainWindow.h(11,10): error C1083: Cannot open include file: 'ChunkStore.h': No such file or directory
+  (compiling source file 'main.cpp')
+  
+C:\Users\User\Desktop\File Compression System\QtWidgetsApplication1\MainWindow.h(11,10): error C1083: Cannot open include file: 'ChunkStore.h': No such file or directory
+  (compiling source file 'MainWindow.cpp')
+  
